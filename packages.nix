@@ -39,7 +39,7 @@
     nextcloud-client
     obsidian
     joplin-desktop # Notizen, Sync via Nextcloud/WebDAV (iOS-App vorhanden)
-    drawio
+    # drawio , aktuell mit Bug deshalb rausgenommen
     meld
     pdfarranger
 
